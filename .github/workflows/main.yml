@@ -16,7 +16,8 @@ jobs:
         shell: bash
         run: |
           ZIP_FILE=""
-          if [ -f AssistantApp-v15.zip ]; then ZIP_FILE="AssistantApp-v15.zip";
+          if [ -f AssistantApp-v16.zip ]; then ZIP_FILE="AssistantApp-v16.zip";
+          elif [ -f AssistantApp-v15.zip ]; then ZIP_FILE="AssistantApp-v15.zip";
           elif [ -f AssistantApp-v14.zip ]; then ZIP_FILE="AssistantApp-v14.zip";
           elif [ -f AssistantApp-v13.zip ]; then ZIP_FILE="AssistantApp-v13.zip";
           elif [ -f AssistantApp-v12.zip ]; then ZIP_FILE="AssistantApp-v12.zip";
